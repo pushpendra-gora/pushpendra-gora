@@ -88,15 +88,23 @@ I bridge **data** and **product engineering** — building analytical skills for
 
 ---
 
-### 📈 GitHub Analytics
+### 📈 GitHub Analytics *(Auto-Updated via GitHub Actions)*
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=pushpendra-gora&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=61DAFB&icon_color=4F46E5&text_color=E2E8F0" alt="Pushpendra's GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=pushpendra-gora&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=61DAFB&text_color=E2E8F0" alt="Top Languages" />
+  <img height="185" src="./assets/github-stats.svg" alt="Pushpendra's GitHub Stats" />
+  <img height="185" src="./assets/top-langs.svg" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=pushpendra-gora&theme=tokyonight&hide_border=true&background=0D1117&ring=4F46E5&fire=61DAFB&currStreakLabel=61DAFB" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=pushpendra-gora&theme=tokyonight&hide_border=true&background=0D1117&ring=4F46E5&fire=38BDF8&currStreakLabel=38BDF8" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/pushpendra-gora/pushpendra-gora/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/pushpendra-gora/pushpendra-gora/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/pushpendra-gora/pushpendra-gora/output/github-contribution-grid-snake-dark.svg" />
+  </picture>
 </p>
 
 ---
