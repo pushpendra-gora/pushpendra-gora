@@ -8,18 +8,18 @@
   <text x="26" y="34" fill="#38BDF8" font-size="16" font-weight="700" font-family="'Segoe UI', Ubuntu, Sans-Serif">Most Used Languages</text>
   <text x="469" y="34" fill="#64748B" font-size="11" text-anchor="end" font-family="'Segoe UI', Ubuntu, Sans-Serif">Auto-synced</text>
   <g transform="translate(26, 54)" clip-path="url(#barClip)">
-    <rect x="0.00" y="0" width="208.49" height="10" fill="#3178C6" /><rect x="208.49" y="0" width="170.76" height="10" fill="#F7DF1E" /><rect x="379.25" y="0" width="29.38" height="10" fill="#B07219" /><rect x="408.63" y="0" width="12.18" height="10" fill="#178600" /><rect x="420.81" y="0" width="12.11" height="10" fill="#38BDF8" /><rect x="432.92" y="0" width="10.08" height="10" fill="#64748B" />
+    <rect x="0.00" y="0" width="210.13" height="10" fill="#3178C6" /><rect x="210.13" y="0" width="169.57" height="10" fill="#F7DF1E" /><rect x="379.70" y="0" width="29.17" height="10" fill="#B07219" /><rect x="408.87" y="0" width="12.09" height="10" fill="#178600" /><rect x="420.96" y="0" width="12.03" height="10" fill="#38BDF8" /><rect x="432.99" y="0" width="10.01" height="10" fill="#64748B" />
   </g>
   
   <g transform="translate(26, 94)">
     <circle cx="5" cy="-4" r="5" fill="#3178C6" />
     <text x="16" y="0" fill="#E2E8F0" font-size="13" font-weight="600" font-family="'Segoe UI', Ubuntu, Sans-Serif">TypeScript</text>
-    <text x="200" y="0" fill="#94A3B8" font-size="12" text-anchor="end" font-family="'Segoe UI', Ubuntu, Sans-Serif">47.1%</text>
+    <text x="200" y="0" fill="#94A3B8" font-size="12" text-anchor="end" font-family="'Segoe UI', Ubuntu, Sans-Serif">47.4%</text>
   </g>
   <g transform="translate(251, 94)">
     <circle cx="5" cy="-4" r="5" fill="#F7DF1E" />
     <text x="16" y="0" fill="#E2E8F0" font-size="13" font-weight="600" font-family="'Segoe UI', Ubuntu, Sans-Serif">JavaScript</text>
-    <text x="200" y="0" fill="#94A3B8" font-size="12" text-anchor="end" font-family="'Segoe UI', Ubuntu, Sans-Serif">38.5%</text>
+    <text x="200" y="0" fill="#94A3B8" font-size="12" text-anchor="end" font-family="'Segoe UI', Ubuntu, Sans-Serif">38.3%</text>
   </g>
   <g transform="translate(26, 122)">
     <circle cx="5" cy="-4" r="5" fill="#B07219" />
